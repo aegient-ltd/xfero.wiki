@@ -2,7 +2,7 @@
 
 ## Description
 
-The xfer thread retrieve items of work from the Output Priority Queue and initiates file transfers to the sites specified in the XO_Xfer table.
+The xfer thread retrieve items of work from the Output Priority Queue and initiates file transfers to the sites specified in the Xfero_Xfer table.
 
 A xfer thread will read from the Output Queue in Priority Order with 1 being High and therefore processed first and 999 being low and processed last.
 
@@ -13,10 +13,10 @@ The work retrieved from the output queue contains the following items:
 Item                    | Description
 ------------------------|--------------------------
 Priority | The priority assigned to the route
-Route ID | Route ID from the XO_Route table
+Route ID | Route ID from the Xfero_Route table
 File Name | Working file name
 Original File Name | Original file name 
-XO Token | Unique logging token
+Xfero Token | Unique logging token
 
 ## Usage Notes
 
