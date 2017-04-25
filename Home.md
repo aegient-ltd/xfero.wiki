@@ -5,13 +5,13 @@
 
 # Design
 
-* [Xfero Navigator](xfero-navigator.md)
+* [Xfero Navigator](https://github.com/tickbox-smc-ltd/xfero/wiki/xfero-navigator)
 * [Data Model](https://github.com/tickbox-smc-ltd/xfero/wiki/data-model)
-* [Database Design](database-design.md)
-* [Scheduler](scheduler.md)
-* [Monitor](monitor.md)
-* [Workflow](workflow.md)
-* [Transfer](transfer.md)
+* [Database Design](https://github.com/tickbox-smc-ltd/xfero/wiki/database-design)
+* [Scheduler](https://github.com/tickbox-smc-ltd/xfero/wiki/scheduler)
+* [Monitor](https://github.com/tickbox-smc-ltd/xfero/wiki/monitor)
+* [Workflow](https://github.com/tickbox-smc-ltd/xfero/wiki/workflow)
+* [Transfer](https://github.com/tickbox-smc-ltd/xfero/wiki/transfer)
 
 # Tools
 
