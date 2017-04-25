@@ -1,3 +1,4 @@
 
 ***
-> Copyright Tickbox SMC Limited
+Copyright Tickbox SMC Limited
+***
