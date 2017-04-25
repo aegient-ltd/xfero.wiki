@@ -2,13 +2,13 @@
 
 ## Description
 
-This function initiates a monitor task. It’s primary purpose it to get a list of directories and filename patterns by querying the XO_Route table to select rows from the table.
+This function initiates a monitor task. It’s primary purpose it to get a list of directories and filename patterns by querying the Xfero_Route table to select rows from the table.
 
-It is also responsible for starting workflow and xfer worker threads, so first it needs to access the XO_Control table to get the number of threads it is required to startup.
+It is also responsible for starting workflow and xfer worker threads, so first it needs to access the Xfero_Control table to get the number of threads it is required to startup.
 
 It then create 2 Priority Queues which are used to allocate work items to the Workflow threads and the Xfer threads.
 
-Next active routes are retrieved from the XO_Route table and a lock acquired on the monitored directory to ensure that other instances of XO running on another node can not access the directory.
+Next active routes are retrieved from the Xfero_Route table and a lock acquired on the monitored directory to ensure that other instances of Xfero running on another node can not access the directory.
 
 A list of files that match the filename pattern is retrieved. If no files are found to match the pattern, the monitor task will process the next route record. Once the rows are exhausted the monitor will simply terminate.
 
