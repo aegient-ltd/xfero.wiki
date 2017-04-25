@@ -4,7 +4,7 @@
 
 This function is an in-process task scheduler that lets you schedule functions (or any other python callables) to be executed at times of your choosing.
 
-It replaces the reliance on externally run cron scripts for long-running applications such as XO. 
+It replaces the reliance on externally run cron scripts for long-running applications such as Xfero. 
 
 ## Features
 
