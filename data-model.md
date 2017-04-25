@@ -33,7 +33,7 @@ Holds specific information about COTS Products configured with xfero.
 
 Column Name       | Type  | PK | Nullable
 ------------------|-------|----|-------------------------
-``cotspattern_id``| INT   | PK | NOT NULL
+``cotspattern_id``| INT   | PK | NOT NULL - AUTO-INCREMENT
 ``cotspattern_product``| TEXT  |    | NOT NULL
 ``cotspattern_pattern_name``| TEXT  |    | NOT NULL
 ``cotspattern_prototype``| TEXT  |    | NOT NULL
@@ -46,7 +46,7 @@ Defined Functions which can be called as part of the workflow.
 
 Column Name       | Type  | PK | Nullable
 ------------------|-------|----|-------------------------
-``function_id``| INT   | PK | NOT NULL
+``function_id``| INT   | PK | NOT NULL - AUTO-INCREMENT
 ``function_name``| TEXT  |    | NOT NULL
 ``function_description``|TEXT  |    |          
 ``function_prototype``| TEXT  |    |
@@ -58,7 +58,7 @@ COTS_Pattern selected when creating the Xfer record.
 
 Column Name       | Type  | PK | Nullable
 ------------------|-------|----|-------------------------
-``partner_id``    | INT   | PK | NOT NULL
+``partner_id``    | INT   | PK | NOT NULL - AUTO-INCREMENT
 ``partner_service_name``| TEXT  |    | NOT NULL
 ``partner_service_description``| TEXT  |    |       
 ``partner_COTS_type``| TEXT  |    | NOT NULL
@@ -97,7 +97,7 @@ Stores information about routes that have been configured
 
 Column Name       | Type  | PK | Nullable
 ------------------|-------|----|-------------------------
-``route_id``      | INT   | PK | NOT NULL
+``route_id``      | INT   | PK | NOT NULL - AUTO-INCREMENT
 ``route_monitoreddir``| TEXT  |    | NOT NULL
 ``route_filenamepattern``| TEXT  |    | NOT NULL
 ``route_active``  | INT   |    | NOT NULL
@@ -115,7 +115,7 @@ Holds information that specifies scheduling information for tasks to be performe
 
 Column Name       | Type  | PK | Nullable
 ------------------|-------|----|-------------------------
-``scheduled_task_id``| INT   | PK | NOT NULL
+``scheduled_task_id``| INT   | PK | NOT NULL - AUTO-INCREMENT
 ``scheduled_task_name``| TEXT  |    | NOT NULL
 ``scheduled_task_function``| TEXT  |    | NOT NULL
 ``scheduled_task_year``| INT   |    |          
@@ -135,7 +135,7 @@ Table contains items that make up a workflow. A workflow for a specific route ca
 
 Column Name       | Type  | PK | Nullable
 ------------------|-------|----|-------------------------
-``workflow_item_id``| INT   | PK | NOT NULL
+``workflow_item_id``| INT   | PK | NOT NULL - AUTO-INCREMENT
 ``workflow_item_route``| INT   |    | NOT NULL
 ``workflow_item_function_to_call``| TEXT  |    | NOT NULL
 ``workflow_item_args``| TEXT  |    |          
@@ -149,7 +149,7 @@ Holds details of file transfers to perform
 
 Column Name       | Type  | PK | Nullable
 ------------------|-------|----|-------------------------
-``xfer_id``       | INT   | PK | NOT NULL
+``xfer_id``       | INT   | PK | NOT NULL - AUTO-INCREMENT
 ``xfer_route``    | INT   |    | NOT NULL
 ``xfer_cotspattern``| INT   |    | NOT NULL
 ``xfer_partner``  | INT   |    | NOT NULL
