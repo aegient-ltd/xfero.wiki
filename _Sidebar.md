@@ -14,4 +14,4 @@
 
 [Transfer](https://github.com/tickbox-smc-ltd/xfero/wiki/transfer)
 
-[Workflow](https://github.com/tickbox-smc-ltd/xfero/wiki/workflow
+[Workflow](https://github.com/tickbox-smc-ltd/xfero/wiki/workflow)
