@@ -1,4 +1,5 @@
 # Data Model
+
 <IMG HERE>
 
 ## Tables
@@ -17,7 +18,7 @@
 
 ### Control
 
-Controls status of XO and facilitates tidy startup and closedown. Ensuring in flight processing completes before closing down.
+Controls status of Xfero and facilitates tidy startup and closedown. Ensuring in flight processing completes before closing down.
 
 
 Column Name       | Type  | PK | Nullable                 |
@@ -141,7 +142,7 @@ Column Name       | Type  | PK | Nullable
 ``workflow_item_args``| TEXT  |    |          
 ``workflow_item_running_order``| INT   |    | NOT NULL
 
-References ``XO_Route through (workflow_item_route)``
+References ``Xfero_Route through (workflow_item_route)``
 
 ### Xfer
 
@@ -156,8 +157,8 @@ Column Name       | Type  | PK | Nullable
 ``xfer_cmd``      | TEXT  |    | NOT NULL
 ``xfer_params``   | TEXT  |    | NOT NULL
 
-References ``XO_Route through (xfer_route)``
+References ``Xfero_Route through (xfer_route)``
 
-References ``XO_COTS_Pattern through (xfer_cotspattern)``
+References ``Xfero_COTS_Pattern through (xfer_cotspattern)``
 
-References ``XO_Partner through (xfer_partner_id)``
+References ``Xfero_Partner through (xfer_partner_id)``
