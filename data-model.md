@@ -20,9 +20,9 @@
 Controls status of XO and facilitates tidy startup and closedown. Ensuring in flight processing completes before closing down.
 
 
-Column Name       | Type  | PK | Nullable
-------------------|-------|----|-------------------------
-``control_id``    | INT   | PK | NOT NULL AUTO-INCREMENT
+Column Name       | Type  | PK | Nullable                 |
+------------------|-------|----|----------------------------
+``control_id``    | INT   | PK | NOT NULL - AUTO-INCREMENT
 ``control_status``| TEXT  |    | NOT NULL
 ``control_pgp_priv_key``| TEXT  |    | NULL     
 ``control_pgp_passphrase``| TEXT  |    | NULL
