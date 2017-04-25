@@ -6,7 +6,7 @@
 # Design
 
 * [Xfero Navigator](xfero-navigator.md)
-* [Data Model](data-model.md)
+* [Data Model](https://github.com/tickbox-smc-ltd/xfero/wiki/data-model)
 * [Database Design](database-design.md)
 * [Scheduler](scheduler.md)
 * [Monitor](monitor.md)
