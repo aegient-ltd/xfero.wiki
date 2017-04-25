@@ -13,10 +13,10 @@ The work retrieved from the input queue contains the following items:
 Item              | Description
 ------------------|---------------------------------
 Priority | The priority assigned to the route
-Route ID | Route ID from the XO_Route table
+Route ID | Route ID from the Xfero_Route table
 File Name | Working file name
 Original File Name | Original file name 
-XO Token | Unique logging token
+Xfero Token | Unique logging token
 
 ### Usage Notes 
 
