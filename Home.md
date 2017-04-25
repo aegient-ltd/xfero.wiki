@@ -1,7 +1,7 @@
 # Overview
 
-* Architectural Overview
-* Features
+* [Architectural Overview](https://github.com/tickbox-smc-ltd/xfero/wiki/overview)
+* [Features](https://github.com/tickbox-smc-ltd/xfero/wiki/features)
 
 # Design
 
