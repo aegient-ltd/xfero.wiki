@@ -15,8 +15,6 @@ It replaces the reliance on externally run cron scripts for long-running applica
 
 You can specify a variety of different expressions on each field, and when determining the next execution time, it finds the earliest possible time that satisfies the conditions in every field. This behavior resembles the Cron utility found in most UNIX-like operating systems.
 
-You can also specify the starting date for the cron-style schedule through the start_date parameter, which can be given as a date or datetime object or text.
-
 Unlike with crontab expressions, you can omit fields that you don't need. Fields greater than the least significant explicitly defined field default to \* while lesser fields default to their minimum values except for week and day_of_week which default to \*. 
 
 For example, if you specify only day=1, minute=20, then the job will execute on the first day of every month on every year at 20 minutes of every hour.
