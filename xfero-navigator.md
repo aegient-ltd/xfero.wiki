@@ -264,10 +264,9 @@ To delete an existing Transformation Function, it must first be selected in the 
 
 ### Priority Levels
 
-The Priority Levels dialogue presents Priorities that can be assigned to Transfers to determine the order by which transfers are processed through Xfero. 
+The Priority Levels dialogue presents Priorities that can be assigned to routes.
 
-The dialogue has a ‘Priorities’ list box, which present the Priorities that have been configured within Xfero that it uses to prioritize Workflow and Transfer processing.
-From this dialogue Priorities can be added, modified and deleted.
+‘Priorities’ are selected from the list box, 
 
 <IMG PRIORITY>
 
@@ -315,8 +314,8 @@ There is only ever one Control record that Xfero uses, and the record must alway
 Entry Field             | Description
 -------------------------|-------------------------
 Control Status | Holds the value 'RUNNING', 'STOPPING' or 'STOPPED' which indicates the status of the Xfero service. (RUNNING = Xfero is active; STOPPING = A Stop request has been submitted to Xfero. Xfero is waiting for all running jobs to complete STOPPED = All Xfero Processes are shut down. When a database is being configured this value should always be set to STOPPED)
-PGP Private Key | Xfero’s PGP Private Key
-PGP Passphrase | Xfero’s Passphrase
+Private Key | Xfero’s PGP Private Key
+Passphrase | Xfero’s Passphrase
 Num of Threads | The value used by Xfero monitor to determine the number of workflow and transfer threads to create.
 
 Having added the required fields, Clicking the ‘OK’ button will create the record and clicking the ‘Cancel’ button will return you to the Xfero Navigator without change.
