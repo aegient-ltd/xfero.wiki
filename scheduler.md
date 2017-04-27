@@ -2,7 +2,7 @@
 
 ## Description
 
-This function is an in-process task scheduler that lets you schedule functions (or any other python callables) to be executed at times of your choosing.
+This function is an in-process task scheduler that lets you schedule functions (or any other callables) to be executed at times of your choosing.
 
 It replaces the reliance on externally run cron scripts for long-running applications such as Xfero. 
 
@@ -13,7 +13,7 @@ It replaces the reliance on externally run cron scripts for long-running applica
 
 ## Cron-style Scheduling
 
-You can specify a variety of different expressions on each field, and when determining the next execution time, it finds the earliest possible time that satisfies the conditions in every field. This behavior resembles the Cron utility found in most UNIX-like operating systems.
+You can specify a variety of different expressions on each field, and when determining the next execution time, it finds the earliest possible time that satisfies the conditions in every field. This behaviour resembles the Cron utility found in most UNIX-like operating systems.
 
 Unlike with crontab expressions, you can omit fields that you don't need. Fields greater than the least significant explicitly defined field default to \* while lesser fields default to their minimum values except for week and day_of_week which default to \*. 
 
@@ -46,7 +46,7 @@ x,y,z | Any | Fire on any matching expression; can combine any number of any of 
 ## Example Uses
 
 - Scheduled pull transfers from partner site.
-- Scheduled outbond transfer (Part of a transfer workflow)
+- Scheduled outbound transfer (Part of a transfer workflow)
 - Scheduled Housekeeping
 
 ## Process Flow
