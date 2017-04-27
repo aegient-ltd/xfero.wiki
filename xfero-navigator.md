@@ -144,19 +144,19 @@ To add a partner the details must be entered in the various entry fields. NOTE: 
 
 Entry Field             | Description
 -------------------------|-------------------------
-Service Name | Holds the partner service name such as CMS, JSA, GFTS_GSI etc
+Service Name | Holds the partner service name
 Description | Holds a description of the partner site.
-COTS Product | Holds the name of the COTS product being used - e.g. BJI, CFT, FTSPS
-System ID | This comprises the Partner name for CFT, the Remote System for BJI and FTP Common Name
+COTS Product | Holds the name of the COTS product being used - e.g. BJI, PeSIT, FTSPS
+System ID | This comprises the Partner name for partner using PeSIT, the Remote System for BJI and FTP Host Name or Target Service Certificate Common Name
 Code | Specifically for BJI and will indicate the type of transfer to perform: B = Binary or T = Text
 Mode | Specifically for BJI. Details the mode of the transfer can be W = Write or R = Read
 Xfero Username | Specifically for BJI. Holds the Username used to perform the transfer
 Xfero Password | Specifically for BJI. Holds the Password of the user used to perform the transfer
 Partner Username | Specifically for BJI & FTPS. Holds the Remote Username of the user on the remote system. NOTE: (For VME this item holds REMOTEUSER/PID)
 Partner Password | Specifically for BJI & FTPS. Holds the Remote Password for the user on the remote system.
-CA Certificate | Specifically for FTPS. Holds the location of the CA Certificate used by SFTPPlus for TLS secured sessions
-Certificate Bundle | Specifically for FTPS. Holds the location of the Partner Certificate Bundle used by SFTPPlus for TLS secured sessions 
-Control Port | Specifically for FTPS. Holds the FTP Control Port number - 21, 12021 etc. (Depends on which ports have been allocated when SFTPPlus was installed)
+CA Certificate | Specifically for FTPS. Holds the location of the CA Certificate used to secure transfers with TLS
+Certificate Bundle | Specifically for FTPS. Holds the location of the Partner Certificate Bundle used to secure transfers with TLS 
+Control Port | Specifically for FTPS. Holds the FTP Control Port number - 21, 12021 etc. (Depends on which ports have been allocated)
 IDF | Specifically for CFT. Holds the IDF to be used for the transfer
 Parm | Specifically for CFT. Holds the PARM which was allocated for this endpoint
 PGP Pub Key | PGP Public Key
@@ -230,7 +230,7 @@ If a COTS Prototype record is deleted a cascade delete will be performed on any 
 
 ### Transformation Functions
 
-The Transformation Functions dialogue presents Functions that can be performed as part of an Xfero workflow. This dialogue provides a reference to the user of Xfero Navigator and as a reference. Modifications to functions do not modify configured workflows.
+The Transformation Functions dialogue presents Functions that can be performed as part of an Xfero workflow. This dialogue details about each of the Transformation Functions. 
 
 The dialogue has a ‘Functions’ list box that present the various functions that have been configured within Xfero.
 From this dialogue Functions can be added, modified and deleted.
@@ -258,7 +258,7 @@ The entry fields can then be modified as required before clicking the ‘Update�
 
 **Delete a Transformation Function**
 
-To delete an existing Transformation Function, it must first be selected in the AV COTS Pattern Prototypes List Box. This will populate the fields on the dialogue:
+To delete an existing Transformation Function, it must first be selected in the Functions List Box. This will populate the fields on the dialogue:
 
 <IMG Xform>
 
