@@ -104,7 +104,7 @@ Transfer Targets are added by clicking the add button directly under the Transfe
 
 - The ‘Select COTS Prototype’ drop down list allows Transfer Prototypes to be selected that are used by Xfero to create a specific transfer request.
 - The ‘Select Target Partner’ drop down list allows the partner to which the file it to be sent to be selected. This is used by Xfero to modify the COTS Prototype selected in the previous step.
-- The ‘Select Del-Source’ drop down determines if Xfero is to delete the source file from the server post transfer. This parameter should only be set to ‘Yes’ for FTP, FTPS and SFTP transfers that are performed using supplied Xfero Transfer client functionality. For Managed file transfers such as Axway CFT or Boldon James Impart, this field should always be set to ‘No’ as file deletion should be performed by the COTS product used for the transfer.
+- The ‘Select Del-Source’ drop down determines if Xfero is to delete the source file from the server post transfer. This parameter should only be set to ‘Yes’ for FTP, FTPS and SFTP transfers. For Managed file transfers such as Axway CFT or Boldon James Impart, this field should always be set to ‘No’ as file deletion should be performed by the COTS product used for the transfer.
 - Once the three drop down selections have been made, the ‘COTS Prototype’ and ‘Command’ entry fields are populated by clicking the ‘Generate’ button.
 - Clicking the ‘OK’ button will create the record and clicking the ‘Cancel’ button will return you to the Xfero Navigator without change.
 
