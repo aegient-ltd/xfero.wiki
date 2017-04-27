@@ -150,8 +150,8 @@ COTS Product | Holds the name of the COTS product being used - e.g. BJI, PeSIT, 
 System ID | This comprises the Partner name for partner using PeSIT, the Remote System for BJI and FTP Host Name or Target Service Certificate Common Name
 Code | Specifically for BJI and will indicate the type of transfer to perform: B = Binary or T = Text
 Mode | Specifically for BJI. Details the mode of the transfer can be W = Write or R = Read
-Xfero Username | Specifically for BJI. Holds the Username used to perform the transfer
-Xfero Password | Specifically for BJI. Holds the Password of the user used to perform the transfer
+Username | Specifically for BJI. Holds the Username used to perform the transfer
+Password | Specifically for BJI. Holds the Password of the user used to perform the transfer
 Partner Username | Specifically for BJI & FTPS. Holds the Remote Username of the user on the remote system. NOTE: (For VME this item holds REMOTEUSER/PID)
 Partner Password | Specifically for BJI & FTPS. Holds the Remote Password for the user on the remote system.
 CA Certificate | Specifically for FTPS. Holds the location of the CA Certificate used to secure transfers with TLS
